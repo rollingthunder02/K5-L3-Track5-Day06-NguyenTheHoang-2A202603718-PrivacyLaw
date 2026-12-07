@@ -1,2 +1,6 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Chống cho mượn tài khoản tài xế (FaceCheck),THOA_THUAN,tai_xe_id;anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,"Luật 91/2025 Điều 19 khoản 1 điểm d (thỏa thuận hợp tác tài xế; không dùng DONG_Y vì không tự nguyện)","Cần hỏi Pháp chế về căn cứ cho sinh trắc và phương án thay thế cho tài xế từ chối"
+P2,Chấm điểm an toàn lái xe và xếp ưu tiên chuyến (SafeScore),THOA_THUAN,tai_xe_id;toa_do_gps;toc_do;gia_toc;diem_an_toan;muc_uu_tien,"Luật 91/2025 Điều 19 khoản 1 điểm d (thực hiện thỏa thuận dịch vụ với tài xế)","Chỉ được thu GPS khi đang có chuyến chở khách để đảm bảo nguyên tắc tối thiểu hóa"
+P3,Xét thưởng tháng và kỷ luật tài xế dựa trên điểm an toàn,KHONG_CO,tai_xe_id;ho_ten;diem_an_toan,"Luật 91/2025 Điều 3 và Điều 19.1.d (mục đích phát sinh ngoài thỏa thuận ban đầu)","Không được áp dụng cho tới khi cập nhật rõ trong hợp đồng hợp tác và quy chế minh bạch"
+P4,Sao lưu phục hồi sự cố hệ thống kho tài xế,THOA_THUAN,tai_xe_id;ket_qua_khop;diem_an_toan,"Luật 91/2025 Điều 19.1.d và Điều 3 (nguyên tắc an toàn dữ liệu)","Ưu tiên sao lưu trong nước và không lưu ảnh sinh trắc quá thời hạn"
+P5,FaceCheck lưu ảnh 90 ngày và dùng ảnh cải thiện mô hình,KHONG_CO,anh_khuon_mat;anh_cccd,"Luật 91/2025 Điều 3 và Điều 9 (không có cơ sở pháp lý và không có đồng ý tự nguyện riêng)","Mục đích ẩn trong điều khoản NCC: buộc từ chối và đàm phán bỏ trước khi ký hợp đồng"

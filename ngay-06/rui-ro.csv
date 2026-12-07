@@ -1,2 +1,7 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,Ảnh khuôn mặt và ảnh CCCD bị lộ từ nhà cung cấp FaceCheck,LO_LOT,2,3,"Ký DPA cấm lưu ảnh quá 24 giờ; không gửi ảnh CCCD mỗi ca; mã hóa dữ liệu khi truyền và lưu",Trưởng vận hành tài xế,1,3
+R2,Chuyển dữ liệu sinh trắc và bản sao lưu ra Singapore thiếu hồ sơ đánh giá tác động,CHUYEN_NUOC_NGOAI,3,3,"Lập và nộp hồ sơ Mẫu 09 tới A05 trong 60 ngày; ưu tiên chuyển sao lưu về máy chủ tại Việt Nam",Trưởng bộ phận Pháp chế,1,2
+R3,Khóa tài khoản sai hoặc hạ mức ưu tiên chuyến tự động làm mất thu nhập oan của tài xế,QUYET_DINH_TU_DONG,2,3,"Mở kênh khiếu nại ngay trên app và có nhân sự vận hành xem xét lại trong 24 giờ trước khi khóa dài hạn",Trưởng vận hành tài xế,1,2
+R4,SDK bên thứ ba thu thừa danh bạ và danh sách ứng dụng; GPS thu cả khi tài xế không chở khách,THU_THUA,3,2,"Tắt cấu hình mặc định hoặc gỡ SDK bên thứ ba; chỉ thu GPS khi đang có chuyến chở khách và giảm tần suất",Giám đốc Sản phẩm,1,1
+R5,FaceCheck sử dụng ảnh tài xế để huấn luyện cải thiện mô hình hoặc dùng điểm an toàn để kỷ luật trái thỏa thuận,SAI_MUC_DICH,3,2,"Đàm phán sửa điều khoản cấm FaceCheck huấn luyện mô hình; không dùng điểm để kỷ luật khi chưa cập nhật hợp đồng",Trưởng bộ phận Pháp chế,1,2
+R6,Ảnh khuôn mặt và lịch sử GPS lưu vô thời hạn làm tăng mức độ thiệt hại nếu xảy ra rò rỉ,LUU_QUA_HAN,3,2,"Ban hành lịch lưu giữ: xóa ảnh sau 24 giờ, xóa GPS chi tiết sau 90 ngày và xóa tự động khi hết hạn",Giám đốc Vận hành,1,2

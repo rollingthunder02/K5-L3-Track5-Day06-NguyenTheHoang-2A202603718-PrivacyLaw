@@ -1,2 +1,9 @@
 buoc,tu,den,truong,vi_tri_den,ben_nhan,ghi_chu
-A1,app_tai_xe,kho_tai_xe,thoi_diem_quet,VN,CASECO,"Ví dụ: sửa, thêm trường, rồi viết tiếp các mũi tên còn lại"
+A1,app_tai_xe,kho_tai_xe,tai_xe_id;anh_khuon_mat;thoi_diem_quet,VN,CASECO,"Chụp ảnh khuôn mặt đầu ca và lưu thời điểm quét tại kho tài xế TP.HCM"
+A2,app_tai_xe,facecheck_sg,anh_khuon_mat;anh_cccd,NUOC_NGOAI,BEN_XU_LY,"Gửi ảnh khuôn mặt và ảnh CCCD sang API FaceCheck Pte. Ltd. tại Singapore"
+A3,facecheck_sg,kho_tai_xe,vector_khuon_mat;ket_qua_khop,VN,CASECO,"FaceCheck trả vector khuôn mặt và kết quả khớp về kho tài xế tại TP.HCM"
+B1,app_tai_xe,kho_tai_xe,tai_xe_id;toa_do_gps;toc_do;gia_toc,VN,CASECO,"Đẩy GPS, tốc độ mỗi giây và gia tốc 50Hz về kho mỗi 5 phút kể cả lúc không chở khách"
+B2,kho_tai_xe,he_thong_xep_chuyen,tai_xe_id;diem_an_toan;muc_uu_tien,VN,CASECO,"Tính điểm an toàn hằng tuần và đặt mức ưu tiên xếp chuyến tự động"
+B3,kho_tai_xe,bo_phan_thuong_ky_luat,tai_xe_id;ho_ten;diem_an_toan,VN,CASECO,"Bộ phận Thưởng và kỷ luật xem điểm an toàn để xét thưởng tháng và kỷ luật"
+C1,kho_tai_xe,sao_luu_sg,tai_xe_id;anh_khuon_mat;vector_khuon_mat;anh_cccd;toa_do_gps;toc_do;gia_toc;diem_an_toan,NUOC_NGOAI,BEN_XU_LY,"Sao lưu hằng đêm toàn bộ kho tài xế sang dịch vụ đám mây vùng Singapore"
+C2,app_tai_xe,sdk_ben_thu_ba,danh_ba_dien_thoai;danh_sach_ung_dung,NUOC_NGOAI,BEN_THU_BA,"SDK phân tích bên thứ ba bật mặc định, chưa rõ nơi lưu nên tạm coi là chuyển ra nước ngoài"
